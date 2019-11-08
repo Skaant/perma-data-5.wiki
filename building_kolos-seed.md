@@ -10,7 +10,7 @@ The KOLOS-SEED is the base travel/colonization module, which brings ZUMS to new 
 * **TRIGHB:** KOLOS
 
 ## Quests
-### `kolos-seed-pop`
+### `kolos-seed-sprout`
 1. Introduces the new user to some basics PERMA-DATA's universe concepts (the FRAST, the ZUMS) using an info dialog.
 1. When the user triggers it, the SEEDS can be made to sprout, resulting in two new buildings :
 
