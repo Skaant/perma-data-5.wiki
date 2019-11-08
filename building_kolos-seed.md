@@ -1,4 +1,4 @@
-# KOLOS-SEED
+# KOLOS-SEED (building)
 The KOLOS-SEED is the base travel/colonization module, which brings ZUMS to new locations through the FRAST.
 
 **Table of contents :**
