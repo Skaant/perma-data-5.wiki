@@ -40,28 +40,47 @@ Even for humans, there is time and attention to save with simpler interactions :
 * Reduction of time required to acquire skills and vision for both users and developers.
 
 ## #5. Playing is learning
+
 > A gamification layer has been added to make data crawling more interesting, and playful.
 
 ## #6. A fantastic universe
 
-## #7. A philosophical tale
+> The story of the PERMA-DATA game (principle 5) takes place between a near future and up to the end of universe : an ideal setup for imaginating tomorrow's solutions.
 
-## #8. Research tool
+## #7. Art for the soul
+
+> Illustrating this very universe (principle 6), creativity and aesthetics are also a support for sharing knowledge better.
+
+## #8. A philosophical tale
+
+> Universe (principle 6) and art (principle 7) seres as an image/metaphor of way more abstract concepts.
+
+## #9. Research tool
 **PERMA-DATA** aims for trustiness
 
-> Sourced and verified [**plant data**], that you can contribute to enlarge by your work.
+> Sourced and verified [**plant data**], that you can contribute to enlarge by your work (principle 11).
 
 There is two kind of contributions :
 * Extracting data from physical sources (eg. a book),
 * Collecting data from your experiments.
 
-## #9. Gardening tool
+## #10. Gardening tool
+> Inventory your genetics, manage plants growing in your garden, get tips and send feedback (principle 11).
 
-## #10. Community tool
+## #11. Community tool
 
-## #11. Collaborative development
+> Gardening (*principle **) is also sharing. We are giving an pleasant interface to chat and visualize tasks.
 
-## #12. Continous improvement
+## #12. Collaborative development
+
+> The application is open-source, ready for user and developer interactions.
+
+## #13. Implementation of shared patterns
+
+> Patterns are defined not to obfuscate architecture but to define a common language, easing design exchanges and code refactoring.
+
+## #14. Continuous improvement
+
 > The application will never stop improving in term of reliability and features.
 
 # Deprecated (to recycle)
