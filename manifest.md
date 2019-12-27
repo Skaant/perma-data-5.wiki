@@ -1,4 +1,3 @@
-# Manifest
 **PERMA-DATA** materializes strong ideas and values. Here are some of the most important ones.
 
 ## #1. Gather and abstract plant data
@@ -40,6 +39,26 @@ Even for humans, there is time and attention to save with simpler interactions :
 * Reduction of users' time spent and interaction needed to fulfill tasks on the application (automation).
 * Reduction of time required to acquire skills and vision for both users and developers.
 
+## #5. Playing is learning
+> A gamification layer has been added to make data crawling more interesting, and playful.
+
+## #6. A fantastic universe
+
+## #7. A philosophical tale
+
+## #8. Research tool
+
+## #9. Gardening tool
+
+## #10. Community tool
+
+## #11. Collaborative development
+
+## #12. Continous improvement
+> The application will never stop improving in term of reliability and features.
+
+# Deprecated (to recycle)
+
 Automation and continuous improvment.
 
 ## #3 **Playing is learning, learning is living**
@@ -61,26 +80,6 @@ Game is part and gate to the artwork.
 * *science-fiction* stands for imagination, innovation, anticipation.
 
 **Creativity, curiosity and diversity in content and styles are encouraged**.
-
-## #5. Playing is learning
-> A gamification layer has been added to make data crawling more interesting, and playful.
-
-## #6. A fantastic universe
-
-## #7. A philosophical tale
-
-## #8. Research tool
-
-## #9. Gardening tool
-
-## #10. Community tool
-
-## #11. Collaborative development
-
-## #12. Continous improvement
-> The application will never stop improving in term of reliability and features.
-
-# Deprecated (to recycle)
 
 ## #5. Tooling and sharing feedback
 **Feedback on plants**
