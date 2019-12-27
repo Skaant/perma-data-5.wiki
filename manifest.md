@@ -1,23 +1,42 @@
 # Manifest
 **PERMA-DATA** materializes strong ideas and values. Here are some of the most important ones.
 
-## #1 Gather, formalize, store, synthetize and display plant data
-**PERMA-DATA** is first about **gathering** *plant data* from different *sources*, and **displaying** it in a ergonomic way.
+## #1. Gather and abstract plant data
 
-*Plant data* can be about culture, production, functions and uses, transformation, conservation, multiplication, history, and a whole lot of different concerns.
+**PERMA-DATA** aims for a huge database.
 
-Both (the tremendous amount of *data* extracted from sources like books, videos, users' feedback, etc) and (the need for an user to find efficiently and economicaly relevant data) **force us to focus on data atomization and agregation**.
+> Extract [**plant data**] from different supports, and then, break it in an atomic and interoperable format.
 
-## #2 **Save energy, save time : optimize**
+[**Plant data**] **concerns** can be culture, production, functions and uses, transformation, conservation, multiplication, history ...
+
+[**Plant data**] **sources/supports** can be books, videos, users' feedback ...
+
+## #2. Shapes plant data for user
+
+**PERMA-DATA** aims for user-experience.
+
+> From this raw and numerous atomic [**plant data**] (*principle 1*), build a user-friendly interface to display consistent data views.
+
+Both the tremendous amount of *data* extracted and the need for an user to find economically (*principle 3*) and efficiently (*principle 4*) consistent information forces us to focus on [**plant data**] abstraction and display.
+
+## #3. Eco-responsible infrastructure
+
 **PERMA-DATA** aims for optimization.
 
-Physicaly and financialy, there is a lot of costs that should be kept as small as possible :
-* Reduction of bandwidth usage (client & server), API calls, CPU-milliseconds (simpler logical operations).
-* Reduction of development time, code complexity, technical debt (standards, technology intelligence, documentation, refactorables).
-* Reduction of provider's features *financial cost* (progressive implementation).
-* Reduction of inherent energy consumption sources leak ()
+> Development and hosting aims for the lowest energetic and financial costs.
 
-Even for humans, there is time and attention to save with **minimalist features and workflows** :
+Physically and financially, there is a lot of costs that should be kept as small as possible :
+* Reduction of bandwidth usage (client & server), API calls, CPU-milliseconds (simpler logical operations),
+* Reduction of development time, code complexity, technical debt (standards, technology intelligence, documentation, refactorables),
+* Reduction of provider's features *financial cost* (progressive implementation).
+
+## 4. Minimalist features and workflows
+
+**PERMA-DATA** aims for simplicity.
+
+> To enforces its low consumption orientation (*principle 3*) and save user time and attention, application remains as simple as possible.
+
+Even for humans, there is time and attention to save with simpler interactions :
 * Reduction of users' time spent and interaction needed to fulfill tasks on the application (automation).
 * Reduction of time required to acquire skills and vision for both users and developers.
 
@@ -42,6 +61,26 @@ Game is part and gate to the artwork.
 * *science-fiction* stands for imagination, innovation, anticipation.
 
 **Creativity, curiosity and diversity in content and styles are encouraged**.
+
+## #5. Playing is learning
+> A gamification layer has been added to make data crawling more interesting, and playful.
+
+## #6. A fantastic universe
+
+## #7. A philosophical tale
+
+## #8. Research tool
+
+## #9. Gardening tool
+
+## #10. Community tool
+
+## #11. Collaborative development
+
+## #12. Continous improvement
+> The application will never stop improving in term of reliability and features.
+
+# Deprecated (to recycle)
 
 ## #5. Tooling and sharing feedback
 **Feedback on plants**
