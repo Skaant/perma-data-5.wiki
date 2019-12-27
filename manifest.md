@@ -47,6 +47,13 @@ Even for humans, there is time and attention to save with simpler interactions :
 ## #7. A philosophical tale
 
 ## #8. Research tool
+**PERMA-DATA** aims for trustiness
+
+> Sourced and verified [**plant data**], that you can contribute to enlarge by your work.
+
+There is two kind of contributions :
+* Extracting data from physical sources (eg. a book),
+* Collecting data from your experiments.
 
 ## #9. Gardening tool
 
