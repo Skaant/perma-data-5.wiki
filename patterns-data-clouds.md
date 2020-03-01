@@ -1,6 +1,8 @@
 # Data tags clouds
 Describes the `data-1..*-tags-1..*-cloud` relation and its uses
 
+**On a plant page, describes the NOVS patrol directions**
+
 ## List of clouds
 * Origins & history
 * Geography
@@ -15,7 +17,7 @@ Describes the `data-1..*-tags-1..*-cloud` relation and its uses
 * Usages
 * Conservation & seeds
 
-### 
+### Origins & history
 * History
 * Relation with humans [through history]
 * 
@@ -36,7 +38,7 @@ Describes the `data-1..*-tags-1..*-cloud` relation and its uses
 
 ### Bio-indications
 
-### Gardening nurture
+### Gardening & nurturing
 
 ### Usages
 
